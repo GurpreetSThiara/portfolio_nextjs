@@ -2,7 +2,7 @@
 /* eslint-disable react/no-unescaped-entities */
 
 import { motion } from "framer-motion"
-import { Database, Smartphone, Globe, Layers, Terminal } from "lucide-react"
+import { Database, Globe, Layers, Server, Sparkles } from "lucide-react"
 import { useTheme } from "@/contexts/theme-context"
 
 export default function SkillsSection() {
@@ -13,62 +13,42 @@ export default function SkillsSection() {
       title: "Frontend",
       icon: Globe,
       skills: [
-        { name: "React.js", icon: "⚛️" },
-        { name: "HTML/CSS", icon: "🌐" },
-        { name: "Tailwind CSS", icon: "🎨" },
-        { name: "Material UI", icon: "📦" },
-        { name: "Chakra UI", icon: "⚡" },
-        { name: "shadcn/ui", icon: "🎯" },
+        { name: "React", icon: "⚛️" },
+        { name: "Next.js", icon: "▲" },
+        { name: "TypeScript", icon: "🟦" },
+        { name: "HTML5", icon: "🌐" },
+        { name: "CSS", icon: "🎨" },
+        { name: "Tailwind CSS", icon: "🌊" },
       ],
     },
     {
       title: "Backend",
-      icon: Database,
+      icon: Server,
       skills: [
-        { name: "Express.js", icon: "🚀" },
-        { name: "Flask", icon: "🐍" },
-        { name: "Spring Boot", icon: "🍃" },
-      ],
-    },
-    {
-      title: "Languages",
-      icon: Terminal,
-      skills: [
-        { name: "JavaScript/TypeScript", icon: "📜" },
-        { name: "Python", icon: "🐍" },
-        { name: "C/C++", icon: "⚙️" },
-        { name: "Core Java", icon: "☕" },
-      ],
-    },
-    {
-      title: "Mobile",
-      icon: Smartphone,
-      skills: [
-        { name: "Flutter", icon: "📱" },
-        { name: "Firebase", icon: "🔥" },
-        { name: "Dart", icon: "🎯" },
-      ],
-    },
-    {
-      title: "Database",
-      icon: Database,
-      skills: [
+        { name: "Expressjs", icon: "🚀" },
         { name: "MongoDB", icon: "🍃" },
-        { name: "Firebase", icon: "🔥" },
-        { name: "Supabase", icon: "⚡" },
+        { name: "PostgreSQL", icon: "🐘" },
+        { name: "REST APIs", icon: "🔌" },
+        { name: "Python Flask", icon: "🐍" },
       ],
     },
     {
-      title: "Tools",
+      title: "DevOps & Tools",
       icon: Layers,
       skills: [
-        { name: "Git & GitHub", icon: "🐙" },
-        { name: "VS Code", icon: "💻" },
-        { name: "Android Studio", icon: "🤖" },
-        { name: "Cursor IDE", icon: "🎯" },
         { name: "Docker", icon: "🐳" },
-        { name: "Dramatiq", icon: "🎭" },
-        { name: "Redis", icon: "🔴" },
+        { name: "Git", icon: "📦" },
+        { name: "GitHub", icon: "🐙" },
+        { name: "Vercel Deployment", icon: "▲" },
+      ],
+    },
+    {
+      title: "AI Tools",
+      icon: Sparkles,
+      skills: [
+        { name: "Claude code", icon: "🤖" },
+        { name: "Cursor", icon: "🎯" },
+        { name: "Windsurf", icon: "🏄" },
       ],
     },
   ]
@@ -178,63 +158,47 @@ export default function SkillsSection() {
                   <div>
                     <span className={currentTheme.codeVariable}>frontend</span>
                     <span className={currentTheme.text}>: [</span>
-                    <span className={currentTheme.codeString}>'React.js'</span>
+                    <span className={currentTheme.codeString}>'React'</span>
                     <span className={currentTheme.text}>, </span>
-                    <span className={currentTheme.codeString}>'HTML/CSS'</span>
+                    <span className={currentTheme.codeString}>'Next.js'</span>
                     <span className={currentTheme.text}>, </span>
-                    <span className={currentTheme.codeString}>'Tailwind'</span>
+                    <span className={currentTheme.codeString}>'TypeScript'</span>
                     <span className={currentTheme.text}>, </span>
-                    <span className={currentTheme.codeString}>'shadcn/ui'</span>
+                    <span className={currentTheme.codeString}>'Tailwind CSS'</span>
                     <span className={currentTheme.text}>],</span>
                   </div>
                   <div>
                     <span className={currentTheme.codeVariable}>backend</span>
                     <span className={currentTheme.text}>: [</span>
-                    <span className={currentTheme.codeString}>'Express.js'</span>
+                    <span className={currentTheme.codeString}>'Expressjs'</span>
                     <span className={currentTheme.text}>, </span>
-                    <span className={currentTheme.codeString}>'Flask'</span>
-                    <span className={currentTheme.text}>, </span>
-                    <span className={currentTheme.codeString}>'Spring Boot'</span>
-                    <span className={currentTheme.text}>],</span>
-                  </div>
-                  <div>
-                    <span className={currentTheme.codeVariable}>languages</span>
-                    <span className={currentTheme.text}>: [</span>
-                    <span className={currentTheme.codeString}>'JavaScript/TS'</span>
-                    <span className={currentTheme.text}>, </span>
-                    <span className={currentTheme.codeString}>'Python'</span>
-                    <span className={currentTheme.text}>, </span>
-                    <span className={currentTheme.codeString}>'Java'</span>
-                    <span className={currentTheme.text}>],</span>
-                  </div>
-                  <div>
-                    <span className={currentTheme.codeVariable}>mobile</span>
-                    <span className={currentTheme.text}>: [</span>
-                    <span className={currentTheme.codeString}>'Flutter'</span>
-                    <span className={currentTheme.text}>, </span>
-                    <span className={currentTheme.codeString}>'Firebase'</span>
-                    <span className={currentTheme.text}>],</span>
-                  </div>
-                  <div>
-                    <span className={currentTheme.codeVariable}>databases</span>
-                    <span className={currentTheme.text}>: [</span>
                     <span className={currentTheme.codeString}>'MongoDB'</span>
                     <span className={currentTheme.text}>, </span>
-                    <span className={currentTheme.codeString}>'Supabase'</span>
+                    <span className={currentTheme.codeString}>'PostgreSQL'</span>
+                    <span className={currentTheme.text}>, </span>
+                    <span className={currentTheme.codeString}>'REST APIs'</span>
                     <span className={currentTheme.text}>],</span>
                   </div>
                   <div>
-                    <span className={currentTheme.codeVariable}>tools</span>
+                    <span className={currentTheme.codeVariable}>devopsAndTools</span>
                     <span className={currentTheme.text}>: [</span>
-                    <span className={currentTheme.codeString}>'Git'</span>
-                    <span className={currentTheme.text}>, </span>
-                    <span className={currentTheme.codeString}>'VS Code'</span>
-                    <span className={currentTheme.text}>, </span>
                     <span className={currentTheme.codeString}>'Docker'</span>
                     <span className={currentTheme.text}>, </span>
-                    <span className={currentTheme.codeString}>'Dramatiq'</span>
+                    <span className={currentTheme.codeString}>'Git'</span>
                     <span className={currentTheme.text}>, </span>
-                    <span className={currentTheme.codeString}>'Redis'</span>
+                    <span className={currentTheme.codeString}>'GitHub'</span>
+                    <span className={currentTheme.text}>, </span>
+                    <span className={currentTheme.codeString}>'Vercel Deployment'</span>
+                    <span className={currentTheme.text}>],</span>
+                  </div>
+                  <div>
+                    <span className={currentTheme.codeVariable}>aiTools</span>
+                    <span className={currentTheme.text}>: [</span>
+                    <span className={currentTheme.codeString}>'Claude code'</span>
+                    <span className={currentTheme.text}>, </span>
+                    <span className={currentTheme.codeString}>'Cursor'</span>
+                    <span className={currentTheme.text}>, </span>
+                    <span className={currentTheme.codeString}>'Windsurf'</span>
                     <span className={currentTheme.text}>]</span>
                   </div>
                 </div>

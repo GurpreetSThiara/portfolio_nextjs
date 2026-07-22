@@ -46,13 +46,13 @@ export default function Footer() {
                   <div>
                     <span className={currentTheme.codeVariable}>author</span>
                     <span className={currentTheme.text}>: </span>
-                    <span className={currentTheme.codeString}>"Gurpreet Singh"</span>
+                    <span className={currentTheme.codeString}>"Gurpreet Singh Thiara"</span>
                     <span className={currentTheme.text}>,</span>
                   </div>
                   <div>
                     <span className={currentTheme.codeVariable}>year</span>
                     <span className={currentTheme.text}>: </span>
-                    <span className={currentTheme.codeVariable}>2024</span>
+                    <span className={currentTheme.codeVariable}>2026</span>
                     <span className={currentTheme.text}>,</span>
                   </div>
                   <div>
@@ -70,7 +70,7 @@ export default function Footer() {
 
           {/* Footer Text */}
           <div className={`flex items-center justify-center gap-2 ${currentTheme.textSecondary} font-mono`}>
-            <span>© 2024 Gurpreet Singh • Crafted with</span>
+            <span>© 2026 Gurpreet Singh Thiara • Crafted with</span>
             <motion.div animate={{ scale: [1, 1.2, 1] }} transition={{ duration: 1, repeat: Number.POSITIVE_INFINITY }}>
               <Heart className={`w-4 h-4 ${currentTheme.error} fill-current`} />
             </motion.div>

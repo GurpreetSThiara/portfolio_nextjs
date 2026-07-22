@@ -64,7 +64,7 @@ export default function HeroSection() {
                     </div>
                     <div className={currentTheme.textSecondary}>
                       <span className={currentTheme.codeComment}>{"// "}</span>
-                      Software Engineer 1 @ Logiciel Solutions Limited
+                      Software Engineer @ Logiciel Solutions Limited
                     </div>
                     <div className="h-4"></div>
                     <div>
@@ -90,13 +90,13 @@ export default function HeroSection() {
                       <div>
                         <span className={currentTheme.codeVariable}>name</span>
                         <span className={currentTheme.text}>: </span>
-                        <span className={currentTheme.codeString}>'Gurpreet Singh'</span>
+                        <span className={currentTheme.codeString}>'Gurpreet Singh Thiara'</span>
                         <span className={currentTheme.text}>,</span>
                       </div>
                       <div>
                         <span className={currentTheme.codeVariable}>role</span>
                         <span className={currentTheme.text}>: </span>
-                        <span className={currentTheme.codeString}>'Software Engineer 1'</span>
+                        <span className={currentTheme.codeString}>'Software Engineer'</span>
                         <span className={currentTheme.text}>,</span>
                       </div>
                       <div>
@@ -193,7 +193,7 @@ export default function HeroSection() {
                 className="mb-8 overflow-hidden"
               >
                 <h1 className="text-4xl sm:text-6xl md:text-8xl font-black tracking-tight mb-6 bg-gradient-to-r from-blue-400 via-purple-500 to-pink-500 bg-clip-text text-transparent leading-tight overflow-hidden text-ellipsis">
-                  Gurpreet Singh
+                  Gurpreet Singh Thiara
                 </h1>
                 <p className={`text-lg md:text-3xl ${currentTheme.textSecondary} max-w-2xl mx-auto leading-relaxed px-4`}>
                   Software Engineer crafting digital experiences that make a difference.

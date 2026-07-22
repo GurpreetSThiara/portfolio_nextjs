@@ -8,9 +8,8 @@ import { Toaster } from "sonner"
 const inter = Inter({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "Gurpreet Singh - Software Engineer",
-  description: "Portfolio of Gurpreet Singh, Software Engineer 1 at Logiciel Solutions Limited",
-    generator: 'v0.dev'
+  title: "Gurpreet Singh Thiara - Software Engineer",
+  description: "Portfolio of Gurpreet Singh Thiara, Software Engineer at Logiciel Solutions Limited",
 }
 
 export default function RootLayout({

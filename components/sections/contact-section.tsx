@@ -15,21 +15,21 @@ export default function ContactSection() {
       method: "email",
       icon: Mail,
       label: "Email",
-      value: "gurpreetthiara221098@gmail.com",
-      href: "mailto:gurpreetthiara221098@gmail.com",
+      value: "thegurpreetthiara@gmail.com",
+      href: "mailto:thegurpreetthiara@gmail.com",
     },
     {
       method: "phone",
       icon: Phone,
       label: "Phone",
-      value: "+91 8872269487, +91 9915116865",
-      href: "tel:+918872269487",
+      value: "+91 9915116865",
+      href: "tel:+919915116865",
     },
     {
       method: "location",
       icon: MapPin,
       label: "Location",
-      value: "Hoshiarpur, Punjab",
+      value: "Ludhiana, Punjab",
       href: "#",
     },
   ]
@@ -102,22 +102,19 @@ export default function ContactSection() {
                       <div>
                         <span className={currentTheme.codeVariable}>email</span>
                         <span className={currentTheme.text}>: </span>
-                        <span className={currentTheme.codeString}>"gurpreetthiara221098@gmail.com"</span>
+                        <span className={currentTheme.codeString}>"thegurpreetthiara@gmail.com"</span>
                         <span className={currentTheme.text}>,</span>
                       </div>
                       <div>
                         <span className={currentTheme.codeVariable}>phone</span>
                         <span className={currentTheme.text}>: </span>
-                        <span className={currentTheme.text}>[</span>
-                        <span className={currentTheme.codeString}>"+91 8872269487"</span>
-                        <span className={currentTheme.text}>, </span>
                         <span className={currentTheme.codeString}>"+91 9915116865"</span>
-                        <span className={currentTheme.text}>],</span>
+                        <span className={currentTheme.text}>,</span>
                       </div>
                       <div>
                         <span className={currentTheme.codeVariable}>location</span>
                         <span className={currentTheme.text}>: </span>
-                        <span className={currentTheme.codeString}>"Hoshiarpur, Punjab"</span>
+                        <span className={currentTheme.codeString}>"Ludhiana, Punjab"</span>
                         <span className={currentTheme.text}>,</span>
                       </div>
                       <div>

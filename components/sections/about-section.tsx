@@ -102,7 +102,7 @@ export default function AboutSection() {
                       <span className={currentTheme.text}>.</span>
                       <span className={currentTheme.codeVariable}>name</span>
                       <span className={currentTheme.text}> = </span>
-                      <span className={currentTheme.codeString}>"Gurpreet Singh"</span>
+                      <span className={currentTheme.codeString}>"Gurpreet Singh Thiara"</span>
                       <span className={currentTheme.text}>;</span>
                       {"\n"}
                       {"    "}
@@ -110,7 +110,7 @@ export default function AboutSection() {
                       <span className={currentTheme.text}>.</span>
                       <span className={currentTheme.codeVariable}>role</span>
                       <span className={currentTheme.text}> = </span>
-                      <span className={currentTheme.codeString}>"Software Engineer 1"</span>
+                      <span className={currentTheme.codeString}>"Software Engineer"</span>
                       <span className={currentTheme.text}>;</span>
                       {"\n"}
                       {"  "}
@@ -161,7 +161,7 @@ export default function AboutSection() {
                 </p>
                 <div className="mt-6 md:mt-8 flex items-center gap-4">
                   <div className={`w-12 h-1 ${currentTheme.accent.replace('text-', 'bg-')} rounded-full`} />
-                  <span className={`font-bold ${currentTheme.text}`}>Gurpreet Singh</span>
+                  <span className={`font-bold ${currentTheme.text}`}>Gurpreet Singh Thiara</span>
                 </div>
               </div>
             </motion.div>
@@ -188,7 +188,7 @@ export default function AboutSection() {
                   transition={{ duration: 0.5 }}
                   className="text-lg sm:text-xl md:text-2xl font-medium mb-4 md:mb-6 leading-tight"
                 >
-                  Hi, I’m <span className={`font-bold ${currentTheme.accent}`}>Gurpreet Singh</span>, a Software Engineer who enjoys building <span className="italic text-white">practical and scalable</span> web applications.
+                  Hi, I’m <span className={`font-bold ${currentTheme.accent}`}>Gurpreet Singh Thiara</span>, a Software Engineer with <span className="font-semibold text-white">2+ years</span> of hands-on experience building scalable web applications and AI-driven tools.
                 </motion.p>
                 <motion.p 
                   initial={{ opacity: 0, x: 20 }}
@@ -196,7 +196,7 @@ export default function AboutSection() {
                   transition={{ duration: 0.5, delay: 0.1 }}
                   className="leading-relaxed"
                 >
-                  Over the past <span className="font-semibold text-white">2 years</span> of my experience, I’ve worked with technologies like <span className={currentTheme.accent}>React</span>, <span className={currentTheme.accent}>Next.js</span>, <span className={currentTheme.accent}>Node.js</span>, and <span className={currentTheme.accent}>Python (Flask)</span> to develop full-stack solutions that solve real problems. I enjoy working across the entire stack because it allows me to understand how products work end-to-end.
+                  I specialize in <span className={currentTheme.accent}>React.js</span>, <span className={currentTheme.accent}>Next.js</span>, <span className={currentTheme.accent}>TypeScript</span>, <span className={currentTheme.accent}>Node.js / Express</span>, and <span className={currentTheme.accent}>Python (Flask)</span> across frontend and backend environments. I have a strong foundation in data structures, OOP concepts, and networking principles.
                 </motion.p>
                 <motion.p 
                   initial={{ opacity: 0, x: 20 }}
@@ -204,7 +204,7 @@ export default function AboutSection() {
                   transition={{ duration: 0.5, delay: 0.2 }}
                   className="leading-relaxed"
                 >
-                  During my time working on production systems, I implemented features such as <span className="font-medium text-white border-b border-blue-500/50">map clustering</span> for large property datasets, integrated authentication using <span className="font-medium text-white border-b border-purple-500/50">Azure Entra</span>, and developed <span className="font-medium text-white border-b border-pink-500/50">web-scraping microservices</span> using Playwright with Flask.
+                  At <span className="font-semibold text-white border-b border-blue-500/50">Logiciel Solutions Limited</span>, I've built AI-assisted real estate valuation platforms with interactive financial models, full-featured Admin Portals, RateHawk travel reservation integrations, Stripe payment processing pipelines, dynamic PDF voucher generation, and PostHog product analytics.
                 </motion.p>
                 <motion.div 
                   initial={{ opacity: 0, scale: 0.95 }}
@@ -216,7 +216,7 @@ export default function AboutSection() {
                     <Zap className="w-12 h-12" />
                   </div>
                   <p className="text-sm md:text-base italic leading-relaxed m-0 relative z-10">
-                    I also enjoy building independent products. One example is my resume builder <a href="https://createfreecv.com" target="_blank" rel="noopener noreferrer" className={`font-bold ${currentTheme.accent} hover:underline inline-flex items-center gap-1`}>createfreecv.com <ExternalLink className="w-3 h-3" /></a>, where I designed a custom PDF generation logic using <span className="font-mono text-xs bg-white/10 px-1.5 py-0.5 rounded">pdf-lib</span> capable of rendering multi-page resume layouts directly in the browser.
+                    I also craft AI tools & products like <a href="https://createfreecv.com" target="_blank" rel="noopener noreferrer" className={`font-bold ${currentTheme.accent} hover:underline inline-flex items-center gap-1`}>Createfreecv.com <ExternalLink className="w-3 h-3" /></a> (ATS resume maker with custom browser PDF engine), <a href="https://mongovision-one.vercel.app/" target="_blank" rel="noopener noreferrer" className={`font-bold ${currentTheme.accent} hover:underline inline-flex items-center gap-1`}>MongoVision <ExternalLink className="w-3 h-3" /></a> (MongoDB GUI explorer), and <a href="https://cosmosagent.vercel.app/" target="_blank" rel="noopener noreferrer" className={`font-bold ${currentTheme.accent} hover:underline inline-flex items-center gap-1`}>Cosmos AI <ExternalLink className="w-3 h-3" /></a> (NASA/NOAA Gemini agent).
                   </p>
                 </motion.div>
                 <motion.p 
@@ -225,7 +225,7 @@ export default function AboutSection() {
                   transition={{ duration: 0.5, delay: 0.4 }}
                   className="leading-relaxed"
                 >
-                  I’m always learning, experimenting with new tools, and looking for ways to build things that are both <span className="font-semibold text-white">technically solid</span> and <span className="italic underline decoration-yellow-500/50">genuinely useful</span>.
+                  I'm passionate about writing clean, efficient code, leveraging modern AI workflows (Claude code, Cursor, Windsurf), and continuously learning new technologies to solve real-world problems.
                 </motion.p>
             </div>
 
@@ -236,24 +236,24 @@ export default function AboutSection() {
                 <div className={`${currentTheme.textSecondary} text-[10px] md:text-xs uppercase tracking-wider font-semibold`}>Experience</div>
               </div>
               <div className={`${currentTheme.cardBg} ${currentTheme.border} border rounded-lg p-3 md:p-4 text-center flex flex-col justify-center`}>
-                <div className={`text-xl md:text-2xl font-bold ${currentTheme.accentSecondary} mb-1`}>9.6</div>
-                <div className={`${currentTheme.textSecondary} text-[10px] md:text-xs uppercase tracking-wider font-semibold`}>M.Tech GPA</div>
+                <div className={`text-xl md:text-2xl font-bold ${currentTheme.accentSecondary} mb-1`}>9.5</div>
+                <div className={`${currentTheme.textSecondary} text-[10px] md:text-xs uppercase tracking-wider font-semibold`}>M.Tech CGPA</div>
               </div>
               <div className={`${currentTheme.cardBg} ${currentTheme.border} border rounded-lg p-3 md:p-4 text-center flex flex-col justify-center`}>
-                <div className={`text-xl md:text-2xl font-bold ${currentTheme.accentSecondary} mb-1`}>7.86</div>
-                <div className={`${currentTheme.textSecondary} text-[10px] md:text-xs uppercase tracking-wider font-semibold`}>B.Tech CSE</div>
+                <div className={`text-xl md:text-2xl font-bold ${currentTheme.accentSecondary} mb-1`}>7.8</div>
+                <div className={`${currentTheme.textSecondary} text-[10px] md:text-xs uppercase tracking-wider font-semibold`}>B.Tech CGPA</div>
               </div>
               <div className={`${currentTheme.cardBg} ${currentTheme.border} border rounded-lg p-3 md:p-4 text-center flex flex-col justify-center`}>
-                <div className={`text-xl md:text-2xl font-bold ${currentTheme.success} mb-1`}>75%</div>
-                <div className={`${currentTheme.textSecondary} text-[10px] md:text-xs uppercase tracking-wider font-semibold`}>12th Grade</div>
+                <div className={`text-xl md:text-2xl font-bold ${currentTheme.success} mb-1`}>3</div>
+                <div className={`${currentTheme.textSecondary} text-[10px] md:text-xs uppercase tracking-wider font-semibold`}>Featured Apps</div>
               </div>
               <div className={`${currentTheme.cardBg} ${currentTheme.border} border rounded-lg p-3 md:p-4 text-center flex flex-col justify-center`}>
-                <div className={`text-xl md:text-2xl font-bold ${currentTheme.success} mb-1`}>9.0</div>
-                <div className={`${currentTheme.textSecondary} text-[10px] md:text-xs uppercase tracking-wider font-semibold`}>10th CGPA</div>
+                <div className={`text-xl md:text-2xl font-bold ${currentTheme.success} mb-1`}>AI + Web</div>
+                <div className={`${currentTheme.textSecondary} text-[10px] md:text-xs uppercase tracking-wider font-semibold`}>Specialty</div>
               </div>
               <div className={`${currentTheme.cardBg} ${currentTheme.border} border rounded-lg p-3 md:p-4 text-center flex flex-col justify-center`}>
-                <div className={`text-xl md:text-2xl font-bold ${currentTheme.warning} mb-1`}>5+</div>
-                <div className={`${currentTheme.textSecondary} text-[10px] md:text-xs uppercase tracking-wider font-semibold`}>Projects</div>
+                <div className={`text-xl md:text-2xl font-bold ${currentTheme.warning} mb-1`}>Full-Stack</div>
+                <div className={`${currentTheme.textSecondary} text-[10px] md:text-xs uppercase tracking-wider font-semibold`}>Focus</div>
               </div>
             </div>
           </motion.div>
