@@ -7,7 +7,8 @@ import {
   Zap, 
   Code, 
   MessageSquare, 
-  X
+  X,
+  Download
 } from "lucide-react"
 import { useTheme } from "@/contexts/theme-context"
 import { Button } from "@/components/ui/button"
@@ -129,8 +130,19 @@ export default function MobileSidebar({ isOpen, onClose }: MobileSidebarProps) {
                   })}
                 </div>
 
-                {/* Mode Switcher */}
-                <div className="mt-8 pt-6 border-t border-white/10">
+                {/* Download Resume Button & Mode Switcher */}
+                <div className="mt-8 pt-6 border-t border-white/10 space-y-3">
+                  <a
+                    href="/resume.pdf"
+                    download="Gurpreet_Singh_Thiara_Resume.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={`w-full flex items-center gap-4 p-4 rounded-lg transition-all duration-300 ${currentTheme.success.replace("text-", "bg-")}/20 ${currentTheme.success} ${currentTheme.success.replace("text-", "border-")}/40 border`}
+                  >
+                    <Download className="w-6 h-6" />
+                    <span className="font-bold">Download Resume</span>
+                  </a>
+
                   <motion.button
                     whileHover={{ scale: 1.02 }}
                     whileTap={{ scale: 0.98 }}

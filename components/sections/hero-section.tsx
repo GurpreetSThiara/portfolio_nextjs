@@ -2,7 +2,7 @@
 /* eslint-disable react/no-unescaped-entities */
 
 import { motion } from "framer-motion"
-import { ChevronDown, Play } from "lucide-react"
+import { ChevronDown, Play, Download } from "lucide-react"
 import { useTheme } from "@/contexts/theme-context"
 import { Button } from "@/components/ui/button"
 
@@ -146,7 +146,7 @@ export default function HeroSection() {
                 initial={{ opacity: 0, y: 30 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.8, delay: 0.6 }}
-                className="flex flex-col sm:flex-row gap-6 justify-center items-center mb-16"
+                className="flex flex-col sm:flex-row gap-4 sm:gap-6 justify-center items-center mb-16"
               >
                 <motion.button
                   whileHover={{ scale: 1.05 }}
@@ -157,6 +157,19 @@ export default function HeroSection() {
                   <Play className="w-5 h-5" />
                   <span>{"developer.showProjects()"}</span>
                 </motion.button>
+
+                <motion.a
+                  whileHover={{ scale: 1.05 }}
+                  whileTap={{ scale: 0.95 }}
+                  href="/resume.pdf"
+                  download="Gurpreet_Singh_Thiara_Resume.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={`flex items-center gap-3 px-8 py-4 ${currentTheme.cardBg} ${currentTheme.border} border-2 hover:${currentTheme.accent.replace("text-", "border-")} ${currentTheme.accent} rounded-lg font-medium transition-all duration-300 ${currentTheme.shadow}`}
+                >
+                  <Download className="w-5 h-5" />
+                  <span>{"developer.downloadResume()"}</span>
+                </motion.a>
 
                 <motion.button
                   whileHover={{ scale: 1.05 }}
@@ -212,6 +225,17 @@ export default function HeroSection() {
                   className="w-full sm:w-auto px-10 py-6 text-base md:text-lg bg-blue-600 hover:bg-blue-700 text-white rounded-full transition-all shadow-xl shadow-blue-500/20"
                 >
                   View My Work
+                </Button>
+                <Button
+                  asChild
+                  variant="outline"
+                  size="lg"
+                  className={`w-full sm:w-auto px-10 py-6 text-base md:text-lg rounded-full border-2 ${currentTheme.border} hover:bg-white/5 transition-all gap-2`}
+                >
+                  <a href="/resume.pdf" download="Gurpreet_Singh_Thiara_Resume.pdf" target="_blank" rel="noopener noreferrer">
+                    <Download className="w-5 h-5" />
+                    Download Resume
+                  </a>
                 </Button>
                 <Button
                   onClick={() => scrollToSection("contact")}

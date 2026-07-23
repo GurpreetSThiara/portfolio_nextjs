@@ -10,7 +10,8 @@ import {
   X, 
   Code, 
   Palette,
-  User
+  User,
+  Download
 } from "lucide-react"
 import { useTheme } from "@/contexts/theme-context"
 import { Button } from "@/components/ui/button"
@@ -149,6 +150,19 @@ export default function TopNavbar({ showSidebarToggle = false, onSidebarToggle }
                 )
               })}
             </div>
+
+            {/* Download Resume Button */}
+            <Button
+              asChild
+              variant="outline"
+              size="sm"
+              className={`hidden sm:flex items-center gap-1.5 border ${currentTheme.border} ${currentTheme.accent} hover:${currentTheme.accent.replace("text-", "bg-")}/10 text-xs font-medium`}
+            >
+              <a href="/resume.pdf" download="Gurpreet_Singh_Thiara_Resume.pdf" target="_blank" rel="noopener noreferrer">
+                <Download className="w-3.5 h-3.5" />
+                <span>Resume</span>
+              </a>
+            </Button>
 
             {/* Theme Toggle */}
             <Button
