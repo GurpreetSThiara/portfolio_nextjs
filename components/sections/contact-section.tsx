@@ -22,7 +22,7 @@ export default function ContactSection() {
       method: "phone",
       icon: Phone,
       label: "Phone",
-      value: "+91 9915116865",
+      value: "+91 9915116865, +91 8872269487",
       href: "tel:+919915116865",
     },
     {
@@ -108,8 +108,11 @@ export default function ContactSection() {
                       <div>
                         <span className={currentTheme.codeVariable}>phone</span>
                         <span className={currentTheme.text}>: </span>
+                        <span className={currentTheme.text}>[</span>
                         <span className={currentTheme.codeString}>"+91 9915116865"</span>
-                        <span className={currentTheme.text}>,</span>
+                        <span className={currentTheme.text}>, </span>
+                        <span className={currentTheme.codeString}>"+91 8872269487"</span>
+                        <span className={currentTheme.text}>],</span>
                       </div>
                       <div>
                         <span className={currentTheme.codeVariable}>location</span>

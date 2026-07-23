@@ -10,10 +10,22 @@ export default function ExperienceSection() {
   const experiences = [
     {
       id: 1,
-      role: "Software Engineer",
       company: "Logiciel Solutions Limited",
-      period: "2026-04 - Present",
+      role: "Software Engineer",
+      period: "2024-09 - Present",
       location: "Ludhiana, Punjab, India",
+      roles: [
+        {
+          title: "Software Engineer",
+          period: "2026-04 - Present",
+          isCurrent: true,
+        },
+        {
+          title: "Associate Software Engineer",
+          period: "2024-09 - 2026-03",
+          isCurrent: false,
+        },
+      ],
       description: [
         "Built the frontend for an AI-assisted real estate valuation platform using Nextjs and TypeScript, developing interactive multi-panel workflows that let users configure and edit complex financial models directly in the browser.",
         "Developed data-intensive form and dashboard UIs with dynamic validation, real-time financial calculations (vacancy, rent, and unit-mix logic), and conditional rendering across multi-step valuation workflows.",
@@ -26,25 +38,11 @@ export default function ExperienceSection() {
         "Integrated multi-provider OAuth (Google & Apple Sign-In), GDPR-compliant account deletion/restoration workflows, PostHog product analytics, and responsive UI components with interactive maps (Google) and multi-parameter search filtering.",
         "Built dynamic PDF voucher generation and responsive HTML email notification engines for multi-room booking confirmations, alongside structured JSON logging and centralised error handling to boost platform reliability.",
       ],
-      technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Stripe API", "RateHawk API", "PostHog", "JWT Auth", "OAuth", "Google Maps"],
+      technologies: ["React.js", "Next.js", "TypeScript", "Tailwind CSS", "Node.js", "Express.js", "MongoDB", "Stripe API", "RateHawk API", "PostHog", "JWT Auth", "OAuth", "Google Maps"],
       status: "current",
     },
     {
       id: 2,
-      role: "Associate Software Engineer",
-      company: "Logiciel Solutions Limited",
-      period: "2024-09 - 2026-03",
-      location: "Ludhiana, Punjab, India",
-      description: [
-        "Developed interactive frontend interfaces and backend API integrations across scalable production web applications.",
-        "Implemented reusable modular React and TypeScript components driving consistency and maintainability.",
-        "Collaborated with cross-functional development teams to deliver features, optimize performance, and maintain high code quality.",
-      ],
-      technologies: ["React.js", "Next.js", "TypeScript", "Node.js", "Express.js", "MongoDB", "REST APIs"],
-      status: "completed",
-    },
-    {
-      id: 3,
       role: "Intern",
       company: "Virtusa",
       period: "2023-09 - 2024-07",
@@ -128,17 +126,45 @@ export default function ExperienceSection() {
                   className={`flex-1 ${currentTheme.cardBg} ${currentTheme.border} border rounded-lg p-5 md:p-6 hover:${currentTheme.accent.replace("text-", "border-")}/50 transition-all duration-300 shadow-lg`}
                 >
                   {/* Header */}
-                    <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between mb-4">
+                  <div className="flex flex-col lg:flex-row lg:items-start lg:justify-between mb-4 gap-4">
                     <div>
-                      <h3 className={`text-lg md:text-xl font-bold ${currentTheme.text} mb-1 ${displayMode === 'developer' ? 'font-mono' : ''}`}>{exp.role}</h3>
-                      <p className={`${currentTheme.accent} font-semibold text-base md:text-lg`}>{exp.company}</p>
+                      {exp.roles ? (
+                        <>
+                          <p className={`${currentTheme.accent} font-bold text-xl md:text-2xl mb-2 ${displayMode === 'developer' ? 'font-mono' : ''}`}>
+                            {exp.company}
+                          </p>
+                          <div className="space-y-2 border-l-2 border-blue-500/40 pl-3 my-2">
+                            {exp.roles.map((r, rIdx) => (
+                              <div key={rIdx} className="flex flex-wrap items-center gap-2">
+                                <span className={`font-semibold text-base md:text-lg ${currentTheme.text} ${displayMode === 'developer' ? 'font-mono' : ''}`}>
+                                  {r.title}
+                                </span>
+                                <span
+                                  className={`text-xs px-2.5 py-0.5 rounded-full border ${
+                                    r.isCurrent
+                                      ? `${currentTheme.success.replace("text-", "bg-")}/20 ${currentTheme.success} ${currentTheme.success.replace("text-", "border-")}`
+                                      : `${currentTheme.cardBg} ${currentTheme.textSecondary} ${currentTheme.border}`
+                                  }`}
+                                >
+                                  {r.period}
+                                </span>
+                              </div>
+                            ))}
+                          </div>
+                        </>
+                      ) : (
+                        <>
+                          <h3 className={`text-lg md:text-xl font-bold ${currentTheme.text} mb-1 ${displayMode === 'developer' ? 'font-mono' : ''}`}>{exp.role}</h3>
+                          <p className={`${currentTheme.accent} font-semibold text-base md:text-lg`}>{exp.company}</p>
+                        </>
+                      )}
                     </div>
-                    <div className="flex flex-col lg:items-end gap-2 mt-2 lg:mt-0">
+                    <div className="flex flex-col lg:items-end gap-2">
                       {exp.status === "current" && (
                         <span
                           className={`inline-flex items-center px-3 py-1 ${currentTheme.success.replace("text-", "bg-")}/20 ${currentTheme.success} text-[10px] md:text-sm font-medium rounded-full ${currentTheme.success.replace("text-", "border-")}/30 border w-fit`}
                         >
-                          Current Position
+                          Current Employer
                         </span>
                       )}
                       <div className={`flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4 ${currentTheme.textSecondary} text-xs md:text-sm ${displayMode === 'developer' ? 'font-mono' : ''}`}>

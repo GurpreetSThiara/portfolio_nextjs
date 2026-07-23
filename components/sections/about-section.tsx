@@ -188,7 +188,7 @@ export default function AboutSection() {
                   transition={{ duration: 0.5 }}
                   className="text-lg sm:text-xl md:text-2xl font-medium mb-4 md:mb-6 leading-tight"
                 >
-                  Hi, I’m <span className={`font-bold ${currentTheme.accent}`}>Gurpreet Singh Thiara</span>, a Software Engineer with <span className="font-semibold text-white">2+ years</span> of hands-on experience building scalable web applications and AI-driven tools.
+                  Hi, I’m <span className={`font-bold ${currentTheme.accent}`}>Gurpreet Singh Thiara</span>, a Software Engineer with <span className={`font-semibold ${currentTheme.text}`}>2+ years</span> of hands-on experience building scalable web applications and AI-driven tools.
                 </motion.p>
                 <motion.p 
                   initial={{ opacity: 0, x: 20 }}
@@ -204,7 +204,7 @@ export default function AboutSection() {
                   transition={{ duration: 0.5, delay: 0.2 }}
                   className="leading-relaxed"
                 >
-                  At <span className="font-semibold text-white border-b border-blue-500/50">Logiciel Solutions Limited</span>, I've built AI-assisted real estate valuation platforms with interactive financial models, full-featured Admin Portals, RateHawk travel reservation integrations, Stripe payment processing pipelines, dynamic PDF voucher generation, and PostHog product analytics.
+                  At <span className={`font-semibold ${currentTheme.text} border-b border-blue-500/50`}>Logiciel Solutions Limited</span>, I've built AI-assisted real estate valuation platforms with interactive financial models, full-featured Admin Portals, RateHawk travel reservation integrations, Stripe payment processing pipelines, dynamic PDF voucher generation, and PostHog product analytics.
                 </motion.p>
                 <motion.div 
                   initial={{ opacity: 0, scale: 0.95 }}

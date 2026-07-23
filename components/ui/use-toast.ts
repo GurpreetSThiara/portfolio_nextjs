@@ -34,19 +34,19 @@ function genId() {
 
 type Action =
   | {
-      type: ActionTypeLiteral
+      type: "ADD_TOAST"
       toast: ToasterToast
     }
   | {
-      type: ActionTypeLiteral
+      type: "UPDATE_TOAST"
       toast: Partial<ToasterToast>
     }
   | {
-      type: ActionTypeLiteral
+      type: "DISMISS_TOAST"
       toastId?: ToasterToast["id"]
     }
   | {
-      type: ActionTypeLiteral
+      type: "REMOVE_TOAST"
       toastId?: ToasterToast["id"]
     }
 
