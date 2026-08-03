@@ -4,3 +4,12 @@ import { twMerge } from "tailwind-merge"
 export function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs))
 }
+
+export function scrollToSection(id: string) {
+  document.getElementById(id)?.scrollIntoView({ behavior: "smooth" })
+}
+
+export function buildMailtoLink(email: string, subject: string, body: string) {
+  const params = new URLSearchParams({ subject, body })
+  return `mailto:${email}?${params.toString().replace(/\+/g, "%20")}`
+}
