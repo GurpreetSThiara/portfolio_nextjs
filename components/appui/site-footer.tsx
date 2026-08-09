@@ -6,7 +6,7 @@ export function SiteFooter() {
   const year = new Date().getFullYear()
 
   return (
-    <footer className="border-t border-border py-10">
+    <footer className="border-t border-border pb-24 pt-10 md:pb-10">
       <Container className="flex flex-col items-center gap-6 sm:flex-row sm:justify-between">
         <p className="font-mono text-sm text-signal-ink-dim">
           gurpreet@thiara<span className="text-signal-ink-faint">:~$</span> echo &quot;thanks for reading&quot;

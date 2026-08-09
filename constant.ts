@@ -1,6 +1,7 @@
-import { Mail, Phone, MapPin, Brain, Zap, Code2, Users } from "lucide-react"
+import { Mail, Phone, MapPin, Brain, Zap, Code2, Users, Home, User } from "lucide-react"
 import type {
   NavItem,
+  TabItem,
   Project,
   ExperienceEntry,
   SkillGroup,
@@ -33,6 +34,13 @@ export const NAV_ITEMS: NavItem[] = [
   { id: "experience", label: "experience" },
   { id: "work", label: "work" },
   { id: "contact", label: "contact" },
+]
+
+export const BOTTOM_TAB_ITEMS: TabItem[] = [
+  { id: "hero", label: "home", icon: Home },
+  { id: "about", label: "about", icon: User },
+  { id: "work", label: "work", icon: Code2 },
+  { id: "contact", label: "contact", icon: Mail },
 ]
 
 export const HERO_TERMINAL_LINES = [

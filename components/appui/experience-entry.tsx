@@ -9,16 +9,16 @@ interface ExperienceEntryProps {
 
 export function ExperienceEntry({ entry }: ExperienceEntryProps) {
   return (
-    <Reveal className="border-t border-border py-10 first:border-t-0 first:pt-0">
-      <article className="grid gap-8 md:grid-cols-12">
-        <div className="md:col-span-3">
+    <Reveal className="border-t border-border py-8 first:border-t-0 first:pt-0 sm:py-10">
+      <article className="grid gap-6 md:grid-cols-12 md:gap-8">
+        <div className="order-2 md:order-1 md:col-span-3">
           <div className="font-mono text-xs text-signal-cyan">#{entry.hash}</div>
           <div className="mt-2 font-mono text-xs text-signal-ink-dim">{entry.period}</div>
           <div className="font-mono text-xs text-signal-ink-dim">{entry.location}</div>
           {entry.status === "current" && <StatusBadge label="current role" className="mt-3" />}
         </div>
 
-        <div className="space-y-5 md:col-span-9">
+        <div className="order-1 space-y-5 md:order-2 md:col-span-9">
           <div>
             <h3 className="text-xl font-semibold text-signal-ink">{entry.company}</h3>
             <div className="mt-2 space-y-1.5">

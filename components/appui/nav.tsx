@@ -1,21 +1,12 @@
 "use client"
 
-import { useState } from "react"
-import { AnimatePresence, motion } from "framer-motion"
-import { Menu, X, Download } from "lucide-react"
+import { Download } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { StatusBadge } from "@/components/appui/status-badge"
 import { NAV_ITEMS, IDENTITY } from "@/constant"
-import { scrollToSection, cn } from "@/lib/utils"
+import { scrollToSection } from "@/lib/utils"
 
 export function Nav() {
-  const [isOpen, setIsOpen] = useState(false)
-
-  const handleNavigate = (id: string) => {
-    scrollToSection(id)
-    setIsOpen(false)
-  }
-
   return (
     <header className="fixed inset-x-0 top-0 z-50 border-b border-border bg-background/85 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-6">
@@ -31,7 +22,7 @@ export function Nav() {
           {NAV_ITEMS.map((item) => (
             <button
               key={item.id}
-              onClick={() => handleNavigate(item.id)}
+              onClick={() => scrollToSection(item.id)}
               className="group font-mono text-sm text-signal-ink-dim transition-colors hover:text-signal-ink"
             >
               <span className="text-signal-cyan">./</span>
@@ -49,45 +40,8 @@ export function Nav() {
               resume
             </a>
           </Button>
-          <Button
-            onClick={() => setIsOpen((prev) => !prev)}
-            variant="ghost"
-            size="icon"
-            className="md:hidden"
-            aria-label={isOpen ? "Close menu" : "Open menu"}
-          >
-            {isOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
-          </Button>
         </div>
       </div>
-
-      <AnimatePresence>
-        {isOpen && (
-          <motion.nav
-            initial={{ height: 0, opacity: 0 }}
-            animate={{ height: "auto", opacity: 1 }}
-            exit={{ height: 0, opacity: 0 }}
-            transition={{ duration: 0.25, ease: "easeOut" }}
-            className="overflow-hidden border-b border-border bg-background md:hidden"
-          >
-            <ul className="flex flex-col px-6 py-4">
-              {NAV_ITEMS.map((item) => (
-                <li key={item.id}>
-                  <button
-                    onClick={() => handleNavigate(item.id)}
-                    className={cn(
-                      "w-full py-3 text-left font-mono text-sm text-signal-ink-dim transition-colors hover:text-signal-ink",
-                    )}
-                  >
-                    <span className="text-signal-cyan">./</span>
-                    {item.label}
-                  </button>
-                </li>
-              ))}
-            </ul>
-          </motion.nav>
-        )}
-      </AnimatePresence>
     </header>
   )
 }

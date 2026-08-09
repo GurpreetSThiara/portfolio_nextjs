@@ -9,17 +9,17 @@ interface ProjectCaseProps {
 
 export function ProjectCase({ project }: ProjectCaseProps) {
   return (
-    <Reveal className="border-t border-border py-16 first:border-t-0 first:pt-0">
-      <article className="grid gap-10 md:grid-cols-12">
-        <div className="flex items-center gap-4 md:col-span-3 md:flex-col md:items-start md:justify-between">
-          <span className="font-mono text-5xl font-semibold text-signal-ink-faint md:text-6xl">{project.index}</span>
+    <Reveal className="border-t border-border py-12 first:border-t-0 first:pt-0 sm:py-16">
+      <article className="grid gap-6 md:grid-cols-12 md:gap-10">
+        <div className="order-2 flex items-center gap-4 md:order-1 md:col-span-3 md:flex-col md:items-start md:justify-between">
+          <span className="font-mono text-4xl font-semibold text-signal-ink-faint sm:text-5xl md:text-6xl">{project.index}</span>
           <div className="font-mono text-xs text-signal-ink-dim">
             <div>{project.domain}</div>
             <div className="mt-1">{project.timeline}</div>
           </div>
         </div>
 
-        <div className="space-y-7 md:col-span-9">
+        <div className="order-1 space-y-5 sm:space-y-7 md:order-2 md:col-span-9">
           <div>
             <h3 className="text-2xl font-semibold text-signal-ink md:text-3xl">{project.name}</h3>
             <p className="mt-2 font-mono text-sm text-signal-amber">{project.tagline}</p>

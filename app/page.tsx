@@ -1,4 +1,5 @@
 import { Nav } from "@/components/appui/nav"
+import { BottomTabBar } from "@/components/appui/bottom-tab-bar"
 import { SiteFooter } from "@/components/appui/site-footer"
 import HeroSection from "@/components/sections/hero-section"
 import AboutSection from "@/components/sections/about-section"
@@ -20,6 +21,7 @@ export default function HomePage() {
         <ContactSection />
       </main>
       <SiteFooter />
+      <BottomTabBar />
     </>
   )
 }

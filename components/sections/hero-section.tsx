@@ -14,10 +14,10 @@ import { scrollToSection } from "@/lib/utils"
 export default function HeroSection() {
   return (
     <section id="hero" className="bg-signal-grid relative flex min-h-screen flex-col justify-center pt-16">
-      <Container className="py-20">
-        <div className="mb-10 space-y-2 font-mono text-sm">
+      <Container className="py-14 sm:py-20">
+        <div className="mb-6 space-y-2 font-mono text-xs sm:mb-10 sm:text-sm">
           {HERO_TERMINAL_LINES.map((line, index) => (
-            <Reveal key={line.prompt} delay={index * ANIMATION.staggerStepSeconds}>
+            <Reveal key={line.prompt} delay={index * ANIMATION.staggerStepSeconds} className={index > 0 ? "hidden sm:block" : undefined}>
               <div className="text-signal-ink-dim">
                 <span className="text-signal-cyan">$</span> {line.prompt}
               </div>
@@ -29,39 +29,43 @@ export default function HeroSection() {
         </div>
 
         <Reveal delay={HERO_TERMINAL_LINES.length * ANIMATION.staggerStepSeconds}>
-          <h1 className="text-5xl font-extrabold leading-[1.05] tracking-tight text-signal-ink sm:text-6xl md:text-8xl">
-            {HERO_HEADLINE.map((line, index) => (
-              <span key={line} className="block">
-                {line}
-                {index === HERO_HEADLINE.length - 1 && <CursorBlink className="ml-2" />}
-              </span>
-            ))}
+          <h1 className="text-4xl font-extrabold leading-[1.15] tracking-tight text-signal-ink sm:text-6xl sm:leading-[1.05] md:text-8xl">
+            {HERO_HEADLINE.map((line, index) => {
+              const isLast = index === HERO_HEADLINE.length - 1
+              return (
+                <span key={line} className="inline sm:block">
+                  {line}
+                  {!isLast && " "}
+                  {isLast && <CursorBlink className="ml-2 hidden sm:inline-block" />}
+                </span>
+              )
+            })}
           </h1>
         </Reveal>
 
         <Reveal delay={(HERO_TERMINAL_LINES.length + 1) * ANIMATION.staggerStepSeconds}>
-          <p className="mt-8 max-w-xl text-lg leading-relaxed text-signal-ink-dim md:text-xl">{HERO_SUBHEAD}</p>
+          <p className="mt-6 max-w-xl text-base leading-relaxed text-signal-ink-dim sm:mt-8 sm:text-lg md:text-xl">{HERO_SUBHEAD}</p>
         </Reveal>
 
         <Reveal delay={(HERO_TERMINAL_LINES.length + 2) * ANIMATION.staggerStepSeconds}>
-          <div className="mt-10 flex flex-wrap items-center gap-4">
-            <Button onClick={() => scrollToSection("work")} className="gap-2 font-mono text-sm">
+          <div className="mt-8 flex flex-col gap-3 sm:mt-10 sm:flex-row sm:flex-wrap sm:items-center sm:gap-4">
+            <Button onClick={() => scrollToSection("work")} className="w-full gap-2 font-mono text-sm sm:w-auto">
               view work
             </Button>
-            <Button asChild variant="outline" className="gap-2 border-border font-mono text-sm">
+            <Button asChild variant="outline" className="w-full gap-2 border-border font-mono text-sm sm:w-auto">
               <a href={IDENTITY.resumePath} download={IDENTITY.resumeFileName} target="_blank" rel="noopener noreferrer">
                 <Download className="h-4 w-4" />
                 resume.pdf
               </a>
             </Button>
-            <Button onClick={() => scrollToSection("contact")} variant="ghost" className="font-mono text-sm text-signal-ink-dim">
+            <Button onClick={() => scrollToSection("contact")} variant="ghost" className="w-full font-mono text-sm text-signal-ink-dim sm:w-auto">
               contact →
             </Button>
           </div>
 
-          <div className="mt-10 flex flex-wrap items-center gap-4 font-mono text-xs text-signal-ink-dim">
+          <div className="mt-8 flex flex-col items-start gap-2 font-mono text-xs text-signal-ink-dim sm:mt-10 sm:flex-row sm:items-center sm:gap-4">
             <StatusBadge label="available for work" />
-            <span className="text-signal-ink-faint">/</span>
+            <span className="hidden text-signal-ink-faint sm:inline">/</span>
             <span>
               currently @ <span className="text-signal-ink">{IDENTITY.company}</span>
             </span>

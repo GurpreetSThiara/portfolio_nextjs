@@ -5,6 +5,12 @@ export interface NavItem {
   label: string
 }
 
+export interface TabItem {
+  id: string
+  label: string
+  icon: LucideIcon
+}
+
 export type ProjectStatus = "active" | "archived"
 
 export interface Project {
