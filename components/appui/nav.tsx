@@ -3,7 +3,7 @@
 import { Download } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { StatusBadge } from "@/components/appui/status-badge"
-import { NAV_ITEMS, IDENTITY } from "@/constant"
+import { NAV_ITEMS, IDENTITY, STATUS_LABELS } from "@/constant"
 import { scrollToSection } from "@/lib/utils"
 
 export function Nav() {
@@ -33,7 +33,7 @@ export function Nav() {
         </nav>
 
         <div className="flex items-center gap-4">
-          <StatusBadge label="available" className="hidden lg:inline-flex" />
+          <StatusBadge label={STATUS_LABELS.online} className="hidden lg:inline-flex" />
           <Button asChild variant="outline" size="sm" className="hidden gap-2 border-border font-mono text-xs sm:inline-flex">
             <a href={IDENTITY.resumePath} download={IDENTITY.resumeFileName} target="_blank" rel="noopener noreferrer">
               <Download className="h-3.5 w-3.5" />

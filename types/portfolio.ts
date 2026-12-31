@@ -38,13 +38,14 @@ export interface ExperienceRole {
 export interface ExperienceEntry {
   id: string
   hash: string
-  company: string
+  title: string
+  subtitle?: string
   location: string
   period: string
-  roles: ExperienceRole[]
+  badge?: string
+  roles?: ExperienceRole[]
   summary: string[]
   tech: string[]
-  status: "current" | "past"
 }
 
 export interface SkillGroup {

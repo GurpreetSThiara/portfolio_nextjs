@@ -15,14 +15,15 @@ export function ExperienceEntry({ entry }: ExperienceEntryProps) {
           <div className="font-mono text-xs text-signal-cyan">#{entry.hash}</div>
           <div className="mt-2 font-mono text-xs text-signal-ink-dim">{entry.period}</div>
           <div className="font-mono text-xs text-signal-ink-dim">{entry.location}</div>
-          {entry.status === "current" && <StatusBadge label="current role" className="mt-3" />}
+          {entry.badge && <StatusBadge label={entry.badge} className="mt-3" />}
         </div>
 
         <div className="order-1 space-y-5 md:order-2 md:col-span-9">
           <div>
-            <h3 className="text-xl font-semibold text-signal-ink">{entry.company}</h3>
+            <h3 className="text-xl font-semibold text-signal-ink">{entry.title}</h3>
+            {entry.subtitle && <p className="mt-2 font-mono text-sm text-signal-amber">{entry.subtitle}</p>}
             <div className="mt-2 space-y-1.5">
-              {entry.roles.map((role) => (
+              {entry.roles?.map((role) => (
                 <div key={role.title} className="flex flex-wrap items-center gap-2 font-mono text-sm text-signal-ink-dim">
                   <span className={role.isCurrent ? "text-signal-green" : "text-signal-ink-faint"}>●</span>
                   <span className="text-signal-ink">{role.title}</span>

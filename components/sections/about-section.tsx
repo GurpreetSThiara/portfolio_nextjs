@@ -2,14 +2,14 @@ import { Container } from "@/components/appui/container"
 import { SectionHeading } from "@/components/appui/section-heading"
 import { Reveal } from "@/components/appui/reveal"
 import { StatGrid } from "@/components/appui/stat-grid"
-import { ABOUT_PARAGRAPHS, STATS, TRAITS } from "@/constant"
+import { ABOUT_PARAGRAPHS, SECTION_COPY, STATS, TRAITS } from "@/constant"
 import { ANIMATION } from "@/config"
 
 export default function AboutSection() {
   return (
     <section id="about" className="py-24 md:py-32">
       <Container>
-        <SectionHeading index="01" kicker="about" title="Full-stack, frontend-obsessed." />
+        <SectionHeading index="01" kicker="about" title={SECTION_COPY.aboutTitle} />
 
         <div className="grid gap-12 md:grid-cols-12">
           <div className="space-y-5 md:col-span-7">

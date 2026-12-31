@@ -7,7 +7,7 @@ import { Container } from "@/components/appui/container"
 import { Reveal } from "@/components/appui/reveal"
 import { CursorBlink } from "@/components/appui/cursor-blink"
 import { StatusBadge } from "@/components/appui/status-badge"
-import { HERO_TERMINAL_LINES, HERO_HEADLINE, HERO_SUBHEAD, IDENTITY } from "@/constant"
+import { HERO_TERMINAL_LINES, HERO_HEADLINE, HERO_SUBHEAD, IDENTITY, STATUS_LABELS } from "@/constant"
 import { ANIMATION } from "@/config"
 import { scrollToSection } from "@/lib/utils"
 
@@ -29,7 +29,7 @@ export default function HeroSection() {
         </div>
 
         <Reveal delay={HERO_TERMINAL_LINES.length * ANIMATION.staggerStepSeconds}>
-          <h1 className="text-4xl font-extrabold leading-[1.15] tracking-tight text-signal-ink sm:text-6xl sm:leading-[1.05] md:text-8xl">
+          <h1 className="text-4xl font-extrabold leading-[1.15] tracking-tight text-signal-ink sm:text-6xl sm:leading-[1.05] md:text-7xl">
             {HERO_HEADLINE.map((line, index) => {
               const isLast = index === HERO_HEADLINE.length - 1
               return (
@@ -64,7 +64,7 @@ export default function HeroSection() {
           </div>
 
           <div className="mt-8 flex flex-col items-start gap-2 font-mono text-xs text-signal-ink-dim sm:mt-10 sm:flex-row sm:items-center sm:gap-4">
-            <StatusBadge label="available for work" />
+            <StatusBadge label={STATUS_LABELS.openToConversations} />
             <span className="hidden text-signal-ink-faint sm:inline">/</span>
             <span>
               currently @ <span className="text-signal-ink">{IDENTITY.company}</span>

@@ -50,7 +50,7 @@ export function ContactForm() {
           id="subject"
           value={values.subject}
           onChange={(e) => updateField("subject", e.target.value)}
-          placeholder="Frontend contract inquiry"
+          placeholder="Frontend engineering role"
           className={FIELD_INPUT_CLASS}
         />
       </div>

@@ -1,7 +1,7 @@
 import { Container } from "@/components/appui/container"
 import { SectionHeading } from "@/components/appui/section-heading"
 import { ProjectCase } from "@/components/appui/project-case"
-import { PROJECTS } from "@/constant"
+import { PROJECTS, SECTION_COPY } from "@/constant"
 
 export default function ProjectsSection() {
   return (
@@ -11,7 +11,7 @@ export default function ProjectsSection() {
           index="04"
           kicker="work"
           title="Selected case studies."
-          description="Three problems, three shipped solutions — not screenshots with a tag list."
+          description={SECTION_COPY.workDescription}
         />
 
         <div>

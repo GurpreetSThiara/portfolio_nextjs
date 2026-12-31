@@ -3,7 +3,7 @@ import { SectionHeading } from "@/components/appui/section-heading"
 import { Reveal } from "@/components/appui/reveal"
 import { SocialLinks } from "@/components/appui/social-links"
 import { ContactForm } from "@/components/appui/contact-form"
-import { CONTACT_METHODS } from "@/constant"
+import { CONTACT_METHODS, SECTION_COPY } from "@/constant"
 
 export default function ContactSection() {
   return (
@@ -12,8 +12,8 @@ export default function ContactSection() {
         <SectionHeading
           index="05"
           kicker="contact"
-          title="Let's ship something."
-          description="Available for select frontend / SaaS UI contract work."
+          title={SECTION_COPY.contactTitle}
+          description={SECTION_COPY.contactDescription}
         />
 
         <div className="grid gap-12 md:grid-cols-12">
